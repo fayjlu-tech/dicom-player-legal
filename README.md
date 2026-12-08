@@ -1,5 +1,6 @@
-# DICOM播放器 — 隐私政策与免责声明
+# DICOM Player (DICOM播放器) — Official Website & Legal Page
 
-Privacy Policy & Disclaimer for the iOS app **DICOM播放器 (DICOM Player)**.
+Landing page, Privacy Policy, and Medical Disclaimer for **DICOM Player (DICOM播放器)** across **macOS, iPhone, and iPad**.
 
-Published page: see `index.html` (served via GitHub Pages).
+- Live page: https://fayjlu-tech.github.io/dicom-player-legal/
+- App Store: https://apps.apple.com/us/app/dicom-player/id6779943799
